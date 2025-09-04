@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Action
+  - AutoCrouch
+  - Ragdoll
+  - Ignore Ragdoll
+  - Boss
+  - Enemy
+  - CompanionAI
+  - Weapon
+  - LookAt
+  - Water
+  - LadderTrigger
+  - ExitWater
+  - Barrel
+  - FreeClimb
+  - ClimbDirection
+  - Zipline
+  - PlayerUI
+  - Collectable
+  - CoverPoint
+  - Interactable
+  - AIAction
+  - Stop
+  - Marcador
+  - Blocks
+  - IaCar
+  - WallRun
+  - Bus
+  - Buildings
+  - Esquina
+  - Missile
+  - GrapplingTarget
+  - Vehicle
+  - TrafficLight
+  - TrafficCarDoor
+  - RCCCarDoor
+  - TrafficCar
+  - Sun
+  - MotorCycle
+  - Home
+  - Robot
+  - DummyCar
+  - boat
+  - FinishPoint
+  - Fail
+  - Bullet
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Player
+  - Enemy
+  - CompanionAI
+  - Triggers
+  - StopMove
+  - Road
+  - HeadTrack
+  - BodyPart
+  - BlockAIRayCast
+  - Pushable
+  - CoverPoint
+  - UpperWall
+  - AICar
+  - Props
+  - Door
+  - Ground
+  - Building
+  - Stone
+  - IgnoreCollision
+  - MotorBike
+  - MiniMap
+  - RCC
+  - Vehicle
+  - PostProcess
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
